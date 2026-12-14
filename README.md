@@ -11,4 +11,4 @@ Spring Boot (Java 21) REST API that assigns the closest available volunteer with
 ./mvnw spring-boot:run
 ```
 
-Set the MySQL connection in `src/main/resources/application.properties` (`spring.datasource.*`) first.
+Create `src/main/resources/application.properties` with your MySQL `spring.datasource.*` settings first.
